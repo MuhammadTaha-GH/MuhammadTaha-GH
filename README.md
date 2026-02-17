@@ -56,7 +56,7 @@ Here are some of the projects I'm working on:
 ## Connect With Me
 
 - GitHub: https://github.com/MuhammadTaha-GH
-- LinkedIn: https://linkedin.com/in/your-linkedin-username
+- LinkedIn: www.linkedin.com/in/muhammad-taha-da
 
 ---
 

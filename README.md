@@ -11,18 +11,26 @@ Actively building data analysis projects to strengthen my portfolio
 
 ## Skills & Tools
 
-### Programming & Query Languages
-![Python](https://img.shields.io/badge/Python-Expert-blue)
-![SQL](https://img.shields.io/badge/SQL-Advanced-blue)
+**Programming & Query Languages**
+- Python
+- SQL
 
-### Data Visualization
-![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow)
-![Excel](https://img.shields.io/badge/Excel-Data%20Analysis-green)
+**Data Visualization**
+- Power BI
+- Excel
 
-### Tools & Technologies
-![Git](https://img.shields.io/badge/Git-Version%20Control-orange)
-![GitHub](https://img.shields.io/badge/GitHub-Portfolio-black)
-![Jupyter Notebook](https://img.shields.io/badge/Jupyter-Notebook-orange)
+**Data Analysis**
+- Data Cleaning
+- Data Transformation
+- Data Visualization
+- Dashboard Creation
+
+**Tools & Technologies**
+- Git & GitHub
+- Jupyter Notebook
+- Microsoft Excel
+- Power BI Desktop
+
 ---
 
 ## Featured Projects

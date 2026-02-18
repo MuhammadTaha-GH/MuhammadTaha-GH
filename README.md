@@ -57,6 +57,7 @@ Here are some of the projects I'm working on:
 
 - GitHub: https://github.com/MuhammadTaha-GH
 - LinkedIn: www.linkedin.com/in/muhammad-taha-da
+- Email: taha.bhurani@gmail.com
 
 ---
 
